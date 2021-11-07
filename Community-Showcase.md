@@ -2,6 +2,8 @@ Feel free to edit this page to add links to GitHub repositories containing your 
 
 **Add your plugins using the following format:**
 
+[Game Image]
+
 [\<user\>/\<repo\>](): <optional_short_description> 
 
 ## Game Plugins
@@ -38,7 +40,11 @@ Feel free to edit this page to add links to GitHub repositories containing your 
 
 * [Log234/SerpentPacManGamePlugin](https://github.com/Log234/SerpentPacManGamePlugin)
 
+![](https://cdn.cloudflare.steamstatic.com/steam/apps/368950/ss_dada7d7e2be665e5b1c99a378f3875881e60261a.jpg?t=1568829069)
+
 * [Martyn0324/SerpentJigoku_kisetsukanGamePlugin](https://github.com/Martyn0324/SerpentJigoku_kisetsukanGamePlugin): Bullet Hell game
+
+![](https://cdn.akamai.steamstatic.com/steam/apps/412670/ss_bdfbd8327afce4c22c62f10b6cc6b970aec36c7a.jpg?t=1568759243)
 
 * [Martyn0324/SerpentBullet_HeavenGamePlugin](https://github.com/Martyn0324/SerpentBullet_HeavenGamePlugin): Yet another bullet hell, Bullet Heaven 2.
 
