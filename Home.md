@@ -10,13 +10,9 @@ New user? Interested in developing your own game agent experiments? The followin
 
 ### Installation
 
-* [Linux Installation Guide](https://github.com/SerpentAI/Serpent/wiki/Linux-Installation-Guide)
-* [Windows Installation Guide](https://github.com/SerpentAI/SerpentAI/wiki/Windows-Installation-Guide)
-* [macOS Installation Guide](https://github.com/SerpentAI/SerpentAI/wiki/macOS-Installation-Guide)
-
-### Updating
-
-* [Updating Serpent.AI](https://github.com/SerpentAI/SerpentAI/wiki/Updating-Serpent.AI)
+* [Linux Installation Guide](https://github.com/Martyn0324/SerpentAI/wiki/Linux-Installation-guide)
+* [Windows Installation Guide](https://github.com/Martyn0324/SerpentAI/wiki/Windows-Installation-Guide)
+* [macOS Installation Guide](https://github.com/Martyn0324/SerpentAI/wiki/MacOS-Installation-guide)
 
 ### Quick Start
 
