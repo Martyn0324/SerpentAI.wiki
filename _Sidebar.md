@@ -30,7 +30,7 @@
 * [Defining Screen Regions](https://github.com/Martyn0324/SerpentAI/wiki/Defining-Screen-Regions)
 * [Capturing Frames and Regions](https://github.com/Martyn0324/SerpentAI/wiki/Capturing-Frames-and-Regions)
 * [Training a Context Classifier](https://github.com/Martyn0324/SerpentAI/wiki/Training-a-Context-Classifier)
-* [Identifying and Locating Sprites](https://github.com/Martyn0324/SerpentAI/wiki/Identifying-and-Locating-Sprites
+* [Identifying and Locating Sprites](https://github.com/Martyn0324/SerpentAI/wiki/Identifying-and-Locating-Sprites)
 * [Isolating Sprites from their Backgrounds](https://github.com/Martyn0324/SerpentAI/wiki/Isolating-Sprites-from-their-background)
 * [Using the Visual Debugger](https://github.com/Martyn0324/SerpentAI/wiki/Using-the-Visual-Debugger)
 
