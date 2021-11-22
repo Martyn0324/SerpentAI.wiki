@@ -53,7 +53,7 @@ Many of the chains now lead nowhere useful, but some still point right to your t
 
 ## Finding the Pointer(s)
 
-Luckily for us, Cheat Engine has a robust set of tools to track down pointers as well. The first step is to find the current location of the address, if you haven’t already, and then add it to the address list once again. Then, right click on it and select “Pointer scan for this address,” as shown:
+Luckily for us, Cheat Engine has a robust set of tools to track down pointers as well. The first step is to find the current location of the address, if you haven’t already, and add it to the address list once again. Then, right click on it and select “Pointer scan for this address,” as shown:
 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/zZRb9xG/image9.png" alt="image9" border="0" /></a>
