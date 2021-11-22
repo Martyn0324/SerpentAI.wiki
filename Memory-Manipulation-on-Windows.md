@@ -48,7 +48,7 @@ Later, you begin a hunt for treasure on a different island. However, this one is
 
 However, the treasure chest you’re looking for isn’t the only one on the island. You once again use your tools to search, and now find that some of the chests contain coordinates to _other_ chests (memory pointers). There are even some chains, one chest leading to another, leading to another, so on and so forth. Struck with an idea, you note all the chains that lead to your treasure before sailing away and coming back.
 
-Many of the chains now lead nowhere useful, but some still point right to your treasure! After a few more tries, you eliminate all but a few paths and pick one of the remaining ones, with its start point always in the same spot. Now, you’re able to come back to _this_ treasure whenever you please as well.
+Many of the chains now lead nowhere useful, but some still point right to your treasure! After a few more tries, you eliminate all but a few paths and pick one of the remaining ones, with its start point always in the same spot. Now, you’re also able to come back to _this_ treasure whenever you please.
 
 
 ## Finding the Pointer(s)
