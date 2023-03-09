@@ -16,8 +16,9 @@ Installing regular Python 3.6+ isn't exactly difficult but Serpent.AI relies on 
 
 #### Installing Anaconda
 
-[Download Anaconda Individual Edition](https://www.anaconda.com/products/individual) the Python 3.9 version of Anaconda3 2021.11 and run the graphical installer.
+[Download Anaconda Individual Edition](https://www.anaconda.com/products/individual) the Python 3.9 version of Anaconda3 and run the graphical installer.
 > [Anaconda3-2021.11-Windows-x86_64.exe (510 MB)](https://repo.anaconda.com/archive/Anaconda3-2021.11-Windows-x86_64.exe)
+> [Anaconda3-2022.10-Windows-x86_64.exe (621 MB)](https://repo.anaconda.com/archive/Anaconda3-2022.10-Windows-x86_64.exe)
 
 The following commands are to be performed in an _Anaconda Prompt_ with elevated privileges (Right click and **Run as Administrator**). It is recommended to create a shortcut to this prompt because every Python and Serpent command will have to be performed from there starting now. 
 
